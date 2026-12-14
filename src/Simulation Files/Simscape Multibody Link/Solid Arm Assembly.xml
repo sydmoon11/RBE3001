@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="06/04/26||14:48:17" using="Simscape Multibody Link Version 7.4" from="SolidWorks 32.5.0"/>
+<ModelUnits mass="kilogram" length="inch"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Solid Arm Assembly" uid="Solid Arm Assembly" version="154">
+<AssemblyFile name="Solid Arm Assembly.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Solid Link 2-1" uid="Solid Link 2-1" entityUid="Solid Link 2*:*Default">
+<Transform>
+<Rotation>0.09894254571100955 0.99486716294409128 0.021206148726246238 -0.20956853302482722 0 0.97779396089657955 0.97277510382104593 -0.10118956515162462 0.20849285189276495</Rotation>
+<Translation>-0.0014473104835400266 0.14841724231320028 0.072134230359098064</Translation>
+</Transform>
+</Instance>
+<Instance name="Solid Link 3-1" uid="Solid Link 3-1" entityUid="Solid Link 3*:*Default">
+<Transform>
+<Rotation>-0.063396235615011384 0.99486716294409139 0.07886853241579049 -0.77941369050863518 -4.4661484332361574e-16 -0.62650961608558686 -0.62329384431225965 -0.10118956515162339 0.77541308703611</Rotation>
+<Translation>0.021112890026405692 0.26216706161252551 0.12925725770316954</Translation>
+</Transform>
+</Instance>
+<Instance name="Solid Base-1" uid="Solid Base-1" grounded="true" entityUid="Solid Base*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.094561782161900865 0.03354406615075782 0.036417046517213919</Translation>
+</Transform>
+</Instance>
+<Instance name="Solid Link 1-1" uid="Solid Link 1-1" entityUid="Solid Link 1*:*Default">
+<Transform>
+<Rotation>-0.10118956515162357 -0.99486716294409139 0 1.5896741318918268e-16 0 1 -0.99486716294409139 0.10118956515162357 1.5161260293250028e-16</Rotation>
+<Translation>0.081546132019570533 0.05343605666404791 0.081557949617403369</Translation>
+</Transform>
+</Instance>
+<Instance name="Solid Gripper-1" uid="Solid Gripper-1" entityUid="Solid Gripper*:*Default">
+<Transform>
+<Rotation>0.099342912112675208 -0.99486716294409172 0.019243541995896538 0.19017318601045144 -2.6378638856572323e-16 -0.98175055860571558 0.97671139295884513 0.10118956515162293 0.18919705803425679</Rotation>
+<Translation>0.053464413014549003 0.3598547143122412 0.053337682920175843</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric2">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Solid Base-1</Uid>
+</InstancePath>
+<Position>0.14998700000000001 0.044426199999999985 0.035250000000000004</Position>
+<Axis>0 -1 -1.5509107624155374e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Solid Link 1-1</Uid>
+</InstancePath>
+<Position>0.012483298653626379 0.024985983601561512 0.025709209486709898</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Solid Base-1</Uid>
+</InstancePath>
+<Position>0.14998700000000001 0.042426199999999997 0.035250000000000004</Position>
+<Axis>0 1 1.5509107624155374e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Solid Link 1-1</Uid>
+</InstancePath>
+<Position>0.012483298653626379 0.024985983601561498 0.022534209486709901</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Solid Link 1-1</Uid>
+</InstancePath>
+<Position>0.012483298653626546 0.033485983601561735 0.082284209486709892</Position>
+<Axis>-1.2490009027033011e-16 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Solid Link 2-1</Uid>
+</InstancePath>
+<Position>0.0078335345910862594 0.034420885030612483 -0.011306383810810394</Position>
+<Axis>0 1 -1.9428902930940239e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric4">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Solid Link 2-1</Uid>
+</InstancePath>
+<Position>0.031833534591086246 0.048095885030611449 0.11669361618918953</Position>
+<Axis>0 -1 1.5612511283791264e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Solid Link 3-1</Uid>
+</InstancePath>
+<Position>0.0071370078618168686 0.017724736650922928 0.0012068954784089786</Position>
+<Axis>0 0.99999999999999989 -1.9428902930940239e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric5">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Solid Link 3-1</Uid>
+</InstancePath>
+<Position>0.0081834431221589621 0.031399736650921897 0.12520247996933431</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Solid Gripper-1</Uid>
+</InstancePath>
+<Position>0.12699999999999997 0.019750000000000004 0.21049999999999999</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Solid Link 2-1</Uid>
+</InstancePath>
+<Position>-0.0080414654089137512 0.037595885030612508 0.0094686161891895659</Position>
+<Axis>0 1 -1.0755285551056204e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Solid Link 1-1</Uid>
+</InstancePath>
+<Position>0.026733298653626517 0.041985983601561735 0.047034209486709937</Position>
+<Axis>-1.2490009027033011e-16 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Solid Link 3-1</Uid>
+</InstancePath>
+<Position>-0.0087379921381831593 0.020899736650922946 0.021981895478408953</Position>
+<Axis>0 0.99999999999999989 -1.1102230246251565e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Solid Link 2-1</Uid>
+</InstancePath>
+<Position>-0.0034164654089137714 0.039595885030611462 0.13094361618918957</Position>
+<Axis>0 -1 1.5612511283791264e-16</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Solid Gripper-1</Uid>
+</InstancePath>
+<Position>0.11200000000000002 0.019000000000000003 0.2205</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Solid Link 3-1</Uid>
+</InstancePath>
+<Position>-0.0063635239901211338 0.022899736650921883 0.090073990849614982</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Distance>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="Solid Base" uid="Solid Base*:*Default" version="133">
+<ModelUnits mass="kilogram" length="inch"/>
+<PartFile name="Solid Base.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.227337078829619</Mass>
+<CenterOfMass>0.15353122602788696 0.013437515295721222 0.19520586756622713</CenterOfMass>
+<Inertia>0.022899804481161284 0.027577257729699271 0.0064311098925786724 -0.00095917102361426992 0.00068130944153286653 -1.1950365991820371e-05</Inertia>
+</MassProperties>
+<GeometryFile name="Solid Base_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Solid Gripper" uid="Solid Gripper*:*Default" version="1261">
+<ModelUnits mass="kilogram" length="inch"/>
+<PartFile name="Solid Gripper.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.14430701732656928</Mass>
+<CenterOfMass>0.19388060295427728 -2.2196997341786674e-09 0.2152141587550685</CenterOfMass>
+<Inertia>0.00012275752687125065 0.00013190471154614589 0.00018551571913239033 -4.052447965359292e-08 1.435353485163071e-05 1.2423615622756028e-07</Inertia>
+</MassProperties>
+<GeometryFile name="Solid Gripper_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="0.25"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="0.25"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="0.25"/>
+<Emissive r="0" g="0" b="0" a="0.25"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Solid Link 1" uid="Solid Link 1*:*Default" version="115">
+<ModelUnits mass="kilogram" length="inch"/>
+<PartFile name="Solid Link 1.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.074910387161731581</Mass>
+<CenterOfMass>0.012483299514475564 0.024566978618471926 0.055519074367333374</CenterOfMass>
+<Inertia>4.1284555669200465e-05 4.0765643260319976e-05 1.9063748110448166e-05 5.2337184120311486e-07 5.0970150898752621e-12 3.603575126600369e-12</Inertia>
+</MassProperties>
+<GeometryFile name="Solid Link 1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Solid Link 2" uid="Solid Link 2*:*Default" version="118">
+<ModelUnits mass="kilogram" length="inch"/>
+<PartFile name="Solid Link 2.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.10834852025711615</Mass>
+<CenterOfMass>0.0089778081220429663 0.055883312591874158 0.080379213969837354</CenterOfMass>
+<Inertia>0.00020217855642978277 0.00019893757610404101 4.271117187956095e-05 -4.0513445930079951e-06 -2.0895104046215463e-05 -1.6786421658916238e-06</Inertia>
+</MassProperties>
+<GeometryFile name="Solid Link 2_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Solid Link 3" uid="Solid Link 3*:*Default" version="124">
+<ModelUnits mass="kilogram" length="inch"/>
+<PartFile name="Solid Link 3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.08939316284779418</Mass>
+<CenterOfMass>0.0053128093913781659 0.039328811931657465 0.080893340700709818</CenterOfMass>
+<Inertia>0.00013899915631910892 0.00012744147469019313 2.5535793927464714e-05 -3.5373593506198197e-06 -5.9359788458393891e-06 -8.1854488769666286e-07</Inertia>
+</MassProperties>
+<GeometryFile name="Solid Link 3_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>

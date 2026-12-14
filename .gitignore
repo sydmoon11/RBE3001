@@ -1,0 +1,42 @@
+# Autosave files
+*.asv
+*.m~
+*.autosave
+*.slx.r*
+*.mdl.r*
+*.bak
+
+
+# Compiled MEX files
+*.mex*
+
+# Packaged app and toolbox files
+*.mlappinstall
+*.mltbx
+
+# Deployable archives
+*.ctf
+
+# Generated helpsearch folders
+helpsearch*/
+
+# Code generation folders
+slprj/
+sccprj/
+codegen/
+
+# Cache files
+*.slxc
+.mat
+
+# Cloud based storage dotfile
+.MATLABDriveTag
+
+# VS Code generated C/C++ browse database
+.vscode/browse.vc.db*
+
+# macOS files
+.DS_Store
+
+# Editor settings
+.vscode/
